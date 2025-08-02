@@ -1,1 +1,1 @@
-###A small tool for measuring time
+#A small tool for measuring time
